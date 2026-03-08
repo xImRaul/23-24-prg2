@@ -12,7 +12,6 @@ public class CentroComercial {
         boolean[] cajaOcupada = new boolean[NUM_CAJAS_INICIALES];
         int[] itemsClienteCaja = new int[NUM_CAJAS_INICIALES];
         int minutosSinCola = 0;
-        int personasEnColaAlFinalizar = 0;
         int personasAtendidas = 0;
         int itemsVendidos = 0;
 
@@ -63,7 +62,7 @@ public class CentroComercial {
             pause(2);
         }
 
-        personasEnColaAlFinalizar = cola;
+        int personasEnColaAlFinalizar = cola;
 
         System.out.println("\nEstadísticas Finales:");
         System.out.println("Número de minutos en que no hubo nadie en cola: " + minutosSinCola);
